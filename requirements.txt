@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+streamlit>=1.35
+reportlab>=4.0
+pytest>=8.0
+# only needed to regenerate README screenshots (scripts/capture_screenshots.py):
+playwright>=1.44

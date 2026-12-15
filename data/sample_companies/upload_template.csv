@@ -1,0 +1,2 @@
+company,ticker,currency,units,revenue_tm2,revenue_tm1,revenue_t0,fcf_t0,growth_y1,growth_y2,growth_y3,growth_y4,growth_y5,fcf_margin,wacc,terminal_growth,net_debt,shares_outstanding,market_price,data_source
+Example Co.,EXMP,USD,millions,900,950,1000,110,0.08,0.07,0.06,0.05,0.04,0.12,0.09,0.025,300,100,15.00,Company annual report FY2025 (replace with your source)
